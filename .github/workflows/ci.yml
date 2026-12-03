@@ -1,8 +1,9 @@
-name: CI 
-on: push 
+name: CI
+
+on: push
 
 jobs:
   test:
-  runs-on: ubuntu-latest
-  steps:
-    -run: echo "test"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Bonjour depuis GitHub"
